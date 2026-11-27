@@ -29,4 +29,10 @@
   # niri: ~/nixos/niri/config.kdl を直接リンク（編集すると rebuild なしで即反映）
   xdg.configFile."niri/config.kdl".source =
     config.lib.file.mkOutOfStoreSymlink "/home/aleph/nixos/niri/config.kdl";
+  programs.bash.enable = true;
+
+  programs.yazi = {
+    enable = true;
+    enableBashIntegration = true;
+  };
 }
