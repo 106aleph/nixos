@@ -17,7 +17,7 @@
   boot.loader.efi.canTouchEfiVariables = true;
 
   boot.initrd.luks.devices."luks-91eba279-c338-4876-9c8d-b5bced8c8f41".device = "/dev/disk/by-uuid/91eba279-c338-4876-9c8d-b5bced8c8f41";
-  networking.hostName = "nixos"; # Define your hostname.
+  networking.hostName = "x13"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
   # Configure network proxy if necessary
@@ -118,6 +118,8 @@
   fonts.packages = with pkgs;[
     noto-fonts-cjk-sans
   ];
+
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   system.stateVersion = "26.05"; # Did you read the comment?
 
