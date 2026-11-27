@@ -10,6 +10,7 @@
       ./hardware-configuration.nix
       ./laptop.nix
       ./chrome.nix
+      ./tailscale.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
