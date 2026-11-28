@@ -17,7 +17,6 @@
     };
   };
 
-  # fuzzel
 
   # niri: ~/nixos/niri/config.kdl を直接リンク（編集すると rebuild なしで即反映）
   xdg.configFile."niri/config.kdl".source =
