@@ -9,6 +9,7 @@
     ../../modules/chrome.nix
     ../../modules/tailscale.nix
     ../../modules/mic-relay.nix
+    ../../modules/editor.nix
   ];
 
   # ブート
