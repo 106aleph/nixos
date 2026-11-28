@@ -5,6 +5,7 @@
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
     ];
     auto-optimise-store = true;
+    experimental-features = [ "nix-command" "flakes" ];
   };
 
   nix.channel.enable = false;
