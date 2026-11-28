@@ -10,20 +10,24 @@
 │       ├── default.nix
 │       └── hardware-configuration.nix
 ├── modules/                  # NixOS モジュール
+│   ├── base.nix
 │   ├── nix.nix
-│   ├── laptop.nix
-│   ├── chrome.nix
-│   ├── tailscale.nix
+│   ├── hardware.nix
+│   ├── desktop.nix
+│   ├── input.nix
 │   ├── files.nix
-│   ├── mic-relay.nix
-│   └── editor.nix
+│   ├── chrome.nix
+│   ├── editor.nix
+│   ├── tailscale.nix
+│   └── mic-relay.nix
 └── home/                     # home-manager
     ├── default.nix
+    ├── git.nix
+    ├── niri.nix
+    ├── noctalia.nix
     ├── apps.nix
-    ├── shell.nix
     ├── media.nix
     ├── mime.nix
-    ├── noctalia.nix
     ├── noctalia/
     │   └── config.toml
     └── niri/

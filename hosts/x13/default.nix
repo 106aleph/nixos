@@ -1,15 +1,16 @@
-{ pkgs, ... }:
-
 {
   imports = [
     ./hardware-configuration.nix
-    ../../modules/files.nix
+    ../../modules/base.nix
     ../../modules/nix.nix
-    ../../modules/laptop.nix
+    ../../modules/hardware.nix
+    ../../modules/desktop.nix
+    ../../modules/input.nix
+    ../../modules/files.nix
     ../../modules/chrome.nix
+    ../../modules/editor.nix
     ../../modules/tailscale.nix
     ../../modules/mic-relay.nix
-    ../../modules/editor.nix
   ];
 
   # ブート
@@ -23,37 +24,6 @@
   boot.initrd.luks.devices."luks-4c3c3854-5129-48c6-8be6-a2d26f84eb58".allowDiscards = true;
 
   networking.hostName = "x13";
-  networking.networkmanager.enable = true;
-
-  # ロケール・キーボード
-  time.timeZone = "Asia/Tokyo";
-  i18n.defaultLocale = "en_US.UTF-8";
-  i18n.extraLocaleSettings = {
-    LC_ADDRESS = "ja_JP.UTF-8";
-    LC_IDENTIFICATION = "ja_JP.UTF-8";
-    LC_MEASUREMENT = "ja_JP.UTF-8";
-    LC_MONETARY = "ja_JP.UTF-8";
-    LC_NAME = "ja_JP.UTF-8";
-    LC_NUMERIC = "ja_JP.UTF-8";
-    LC_PAPER = "ja_JP.UTF-8";
-    LC_TELEPHONE = "ja_JP.UTF-8";
-    LC_TIME = "ja_JP.UTF-8";
-  };
-  services.xserver.xkb = {
-    layout = "jp";
-    variant = "";
-  };
-  console.earlySetup = true;
-
-  nixpkgs.config.allowUnfree = true;
-
-  programs.niri.enable = true;
-
-  environment.systemPackages = with pkgs; [
-    alacritty
-    xwayland-satellite
-    git
-  ];
 
   system.stateVersion = "26.05"; # 変更しない
 }
