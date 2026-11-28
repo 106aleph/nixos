@@ -1,0 +1,22 @@
+## 構成
+
+```
+.
+├── flake.nix
+├── flake.lock
+├── hosts/
+│   └── x13/                  # ホスト固有設定
+│       ├── default.nix
+│       └── hardware-configuration.nix
+├── modules/                  # NixOS モジュール
+│   ├── nix.nix
+│   ├── laptop.nix
+│   ├── chrome.nix
+│   ├── tailscale.nix
+│   └── files.nix
+└── home/                     # home-manager
+    ├── default.nix
+    ├── noctalia.nix
+    └── niri/
+        └── config.kdl
+```
