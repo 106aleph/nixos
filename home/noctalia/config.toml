@@ -54,3 +54,6 @@ path = "/home/aleph/Pictures/Wallpaper/elegant-smoke-wallpaper-background-dark-d
 [theme.templates]
 enable_builtin_templates = true
 builtin_ids = [ "niri" ]
+
+[backdrop]
+enabled = true
