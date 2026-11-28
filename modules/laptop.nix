@@ -6,7 +6,7 @@
 
   hardware.enableRedistributableFirmware = true;
   hardware.graphics.enable = true;
-  services.fwupd.enable = true;      # ThinkPad の BIOS/ファームウェア更新
+  services.fwupd.enable = true; # ThinkPad の BIOS/ファームウェア更新
   services.fstrim.enable = true;
   zramSwap.enable = true;
 
@@ -33,7 +33,11 @@
     enable = true;
     type = "fcitx5";
     fcitx5.waylandFrontend = true;
-    fcitx5.addons = with pkgs; [ fcitx5-mozc-ut fcitx5-gtk qt6Packages.fcitx5-configtool ];
+    fcitx5.addons = with pkgs; [
+      fcitx5-mozc-ut
+      fcitx5-gtk
+      qt6Packages.fcitx5-configtool
+    ];
   };
 
   # フォント
@@ -44,35 +48,47 @@
     noto-fonts-color-emoji
   ];
   fonts.fontconfig.defaultFonts = {
-    sansSerif = [ "Noto Sans CJK JP" "Noto Sans" ];
-    serif     = [ "Noto Serif CJK JP" "Noto Serif" ];
+    sansSerif = [
+      "Noto Sans CJK JP"
+      "Noto Sans"
+    ];
+    serif = [
+      "Noto Serif CJK JP"
+      "Noto Serif"
+    ];
     monospace = [ "Noto Sans Mono CJK JP" ];
-    emoji     = [ "Noto Color Emoji" ];
+    emoji = [ "Noto Color Emoji" ];
   };
 
   # niri 周り
   environment.systemPackages = with pkgs; [
     wl-clipboard
-    brightnessctl   # 輝度キー
+    brightnessctl # 輝度キー
     playerctl
-    pavucontrol     # 音量ミキサー
-    bluetui         # Bluetooth TUI
+    pavucontrol # 音量ミキサー
+    bluetui # Bluetooth TUI
   ];
 
   users.users."aleph" = {
     isNormalUser = true;
     description = "aleph";
-    extraGroups = [ "networkmanager" "wheel" "video" ];
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+      "video"
+    ];
   };
   # ダークモード
   programs.dconf = {
     enable = true;
-    profiles.user.databases = [{
-      settings."org/gnome/desktop/interface" = {
-        color-scheme = "prefer-dark";
-        gtk-theme = "Adwaita-dark";
-      };
-    }];
+    profiles.user.databases = [
+      {
+        settings."org/gnome/desktop/interface" = {
+          color-scheme = "prefer-dark";
+          gtk-theme = "Adwaita-dark";
+        };
+      }
+    ];
   };
 
   qt = {
