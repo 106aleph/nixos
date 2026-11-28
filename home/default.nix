@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 
 {
-  imports = [ ./noctalia.nix ./apps.nix ];
+  imports = [ ./noctalia.nix ./apps.nix ./shell.nix ];
 
   home.username = "aleph";
   home.homeDirectory = "/home/aleph";
