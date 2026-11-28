@@ -33,8 +33,4 @@
     config.lib.file.mkOutOfStoreSymlink "/home/aleph/nixos/home/niri/config.kdl";
   programs.bash.enable = true;
 
-  programs.yazi = {
-    enable = true;
-    enableBashIntegration = true;
-  };
 }
