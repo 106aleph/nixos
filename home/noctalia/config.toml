@@ -50,3 +50,7 @@ wallpaper_scheme = "m3-content"
 [wallpaper.default]
 path = "/home/aleph/Pictures/Wallpaper/elegant-smoke-wallpaper-background-dark-design.jpg"
 
+
+[theme.templates]
+enable_builtin_templates = true
+builtin_ids = [ "niri" ]

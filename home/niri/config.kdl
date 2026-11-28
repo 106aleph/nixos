@@ -631,3 +631,5 @@ window-rule {
 debug {
     honor-xdg-activation-with-invalid-serial
 }
+
+include "/home/aleph/.config/niri/noctalia.kdl"
