@@ -6,6 +6,7 @@
     ./apps.nix
     ./shell.nix
     ./media.nix
+    ./mime.nix
   ];
 
   home.username = "aleph";

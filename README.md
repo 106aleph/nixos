@@ -22,6 +22,7 @@
     ├── apps.nix
     ├── shell.nix
     ├── media.nix
+    ├── mime.nix
     ├── noctalia.nix
     ├── noctalia/
     │   └── config.toml

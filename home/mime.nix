@@ -1,0 +1,31 @@
+{ lib, ... }:
+
+let
+  browser = "google-chrome.desktop";
+  video = "mpv.desktop";
+in
+{
+  xdg.mimeApps = {
+    enable = true;
+    defaultApplications = {
+      "text/html" = browser;
+      "x-scheme-handler/http" = browser;
+      "x-scheme-handler/https" = browser;
+      "x-scheme-handler/about" = browser;
+      "x-scheme-handler/unknown" = browser;
+    }
+    // lib.genAttrs [
+      "video/mp4"
+      "video/x-matroska"
+      "video/webm"
+      "video/quicktime"
+      "video/x-msvideo"
+      "video/mpeg"
+      "video/mp2t"
+      "video/x-flv"
+      "video/x-ms-wmv"
+      "video/3gpp"
+      "video/ogg"
+    ] (_: video);
+  };
+}
