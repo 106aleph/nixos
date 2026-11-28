@@ -15,7 +15,8 @@
 │   ├── chrome.nix
 │   ├── tailscale.nix
 │   ├── files.nix
-│   └── mic-relay.nix
+│   ├── mic-relay.nix
+│   └── editor.nix
 └── home/                     # home-manager
     ├── default.nix
     ├── apps.nix
