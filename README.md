@@ -16,6 +16,7 @@
 │   └── files.nix
 └── home/                     # home-manager
     ├── default.nix
+    ├── apps.nix
     ├── noctalia.nix
     └── niri/
         └── config.kdl
