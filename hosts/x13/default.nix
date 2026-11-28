@@ -113,7 +113,6 @@
 
   environment.systemPackages = with pkgs; [
     alacritty
-    fuzzel
     xwayland-satellite
     git
   ];
