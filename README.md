@@ -13,7 +13,8 @@
 │   ├── laptop.nix
 │   ├── chrome.nix
 │   ├── tailscale.nix
-│   └── files.nix
+│   ├── files.nix
+│   └── mic-relay.nix
 └── home/                     # home-manager
     ├── default.nix
     ├── apps.nix
