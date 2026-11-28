@@ -1,8 +1,11 @@
-{ inputs, ... }:
+{ config, inputs, ... }:
 
 {
   imports = [ inputs.noctalia.homeModules.default ];
 
   programs.noctalia.enable = true;
-  # settings はまず GUI で調整する。ここに書くと設定ファイルが読み取り専用になる
+
+  # ベース設定はリポジトリで管理（編集で即反映）。GUI の変更は ~/.local/state/noctalia/settings.toml に入り、こちらより優先
+  xdg.configFile."noctalia/config.toml".source =
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/home/noctalia/config.toml";
 }
