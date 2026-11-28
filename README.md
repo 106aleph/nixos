@@ -20,6 +20,8 @@
     ├── apps.nix
     ├── shell.nix
     ├── noctalia.nix
+    ├── noctalia/
+    │   └── config.toml
     └── niri/
         └── config.kdl
 ```
