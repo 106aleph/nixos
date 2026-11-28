@@ -1,6 +1,8 @@
 { config, pkgs, ... }:
 
 {
+  imports = [ ./noctalia.nix ];
+
   home.username = "aleph";
   home.homeDirectory = "/home/aleph";
   home.stateVersion = "26.05";

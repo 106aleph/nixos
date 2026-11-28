@@ -50,12 +50,7 @@
   };
 
   # niri 周り
-  security.pam.services.swaylock = {};
   environment.systemPackages = with pkgs; [
-    waybar          # ステータスバー
-    mako            # 通知
-    swaylock        # 画面ロック
-    swayidle        # 自動ロック・サスペンド
     wl-clipboard
     brightnessctl   # 輝度キー
     playerctl
