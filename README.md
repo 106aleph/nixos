@@ -4,6 +4,7 @@
 .
 ├── flake.nix
 ├── flake.lock
+├── .gitignore
 ├── hosts/
 │   └── x13/                  # ホスト固有設定
 │       ├── default.nix
