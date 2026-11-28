@@ -8,10 +8,11 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      ./files.nix
-      ./laptop.nix
-      ./chrome.nix
-      ./tailscale.nix
+      ../../modules/files.nix
+      ../../modules/nix.nix
+      ../../modules/laptop.nix
+      ../../modules/chrome.nix
+      ../../modules/tailscale.nix
     ];
 
   # Use the systemd-boot EFI boot loader.

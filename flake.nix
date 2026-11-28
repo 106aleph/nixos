@@ -10,17 +10,19 @@
     };
   };
 
-  outputs = { self, nixpkgs, nixos-hardware, home-manager, ... }: {
+  outputs = inputs@{ self, nixpkgs, nixos-hardware, home-manager, ... }: {
     nixosConfigurations.x13 = nixpkgs.lib.nixosSystem {
+      specialArgs = { inherit inputs; };
       modules = [
-        ./configuration.nix
+        ./hosts/x13
         nixos-hardware.nixosModules.lenovo-thinkpad-x13-amd
         home-manager.nixosModules.home-manager
         {
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
           home-manager.backupFileExtension = "bak";
-          home-manager.users.aleph = import ./home.nix;
+          home-manager.extraSpecialArgs = { inherit inputs; };
+          home-manager.users.aleph = import ./home;
         }
       ];
     };
