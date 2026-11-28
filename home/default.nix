@@ -5,6 +5,7 @@
     ./noctalia.nix
     ./apps.nix
     ./shell.nix
+    ./media.nix
   ];
 
   home.username = "aleph";
