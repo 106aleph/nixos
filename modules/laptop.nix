@@ -8,6 +8,7 @@
   hardware.graphics.enable = true;
   services.fwupd.enable = true;      # ThinkPad の BIOS/ファームウェア更新
   services.fstrim.enable = true;
+  zramSwap.enable = true;
 
   # 音声
   security.rtkit.enable = true;
