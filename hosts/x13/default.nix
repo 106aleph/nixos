@@ -13,6 +13,7 @@
       ../../modules/laptop.nix
       ../../modules/chrome.nix
       ../../modules/tailscale.nix
+      ../../modules/mic-relay.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
