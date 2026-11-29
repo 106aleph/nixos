@@ -3,6 +3,7 @@
 let
   browser = "google-chrome.desktop";
   video = "mpv.desktop";
+  image = "org.gnome.Loupe.desktop";
 in
 {
   xdg.mimeApps = {
@@ -26,6 +27,19 @@ in
       "video/x-ms-wmv"
       "video/3gpp"
       "video/ogg"
-    ] (_: video);
+    ] (_: video)
+    // lib.genAttrs [
+      "image/jpeg"
+      "image/png"
+      "image/gif"
+      "image/webp"
+      "image/tiff"
+      "image/bmp"
+      "image/svg+xml"
+      "image/heif"
+      "image/heic"
+      "image/avif"
+      "image/jxl"
+    ] (_: image);
   };
 }
