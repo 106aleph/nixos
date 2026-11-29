@@ -4,6 +4,7 @@ let
   browser = "google-chrome.desktop";
   video = "mpv.desktop";
   image = "org.gnome.Loupe.desktop";
+  audio = "org.gnome.Rhythmbox3.desktop";
 in
 {
   xdg.mimeApps = {
@@ -40,6 +41,16 @@ in
       "image/heic"
       "image/avif"
       "image/jxl"
-    ] (_: image);
+    ] (_: image)
+    // lib.genAttrs [
+      "audio/mpeg"
+      "audio/flac"
+      "audio/mp4"
+      "audio/aac"
+      "audio/ogg"
+      "audio/x-vorbis+ogg"
+      "audio/x-opus+ogg"
+      "audio/x-wav"
+    ] (_: audio);
   };
 }

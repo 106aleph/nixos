@@ -16,6 +16,7 @@
 │   ├── desktop.nix
 │   ├── input.nix
 │   ├── files.nix
+│   ├── smb.nix
 │   ├── chrome.nix
 │   ├── editor.nix
 │   ├── tailscale.nix

@@ -7,6 +7,7 @@
     ../../modules/desktop.nix
     ../../modules/input.nix
     ../../modules/files.nix
+    ../../modules/smb.nix
     ../../modules/chrome.nix
     ../../modules/editor.nix
     ../../modules/tailscale.nix
