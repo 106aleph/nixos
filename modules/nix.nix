@@ -19,5 +19,5 @@
     options = "--delete-older-than 14d";
   };
 
-  boot.loader.systemd-boot.configurationLimit = 10;
+  boot.loader.systemd-boot.configurationLimit = 20;
 }
