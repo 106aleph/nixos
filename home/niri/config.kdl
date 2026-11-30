@@ -618,6 +618,12 @@ output "eDP-1" {
     scale 1.0
 }
 
+// home/cursor.nix の home.pointerCursor と合わせる
+cursor {
+    xcursor-theme "Adwaita"
+    xcursor-size 24
+}
+
 // ---- Noctalia ----
 spawn-at-startup "noctalia"
 

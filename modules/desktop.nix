@@ -11,6 +11,7 @@
     playerctl
     pavucontrol # 音量ミキサー
     bluetui # Bluetooth TUI
+    adw-gtk3 # GTK3 を libadwaita 風に
   ];
 
   # ダークモード
@@ -20,7 +21,7 @@
       {
         settings."org/gnome/desktop/interface" = {
           color-scheme = "prefer-dark";
-          gtk-theme = "Adwaita-dark";
+          gtk-theme = "adw-gtk3-dark";
         };
       }
     ];

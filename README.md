@@ -29,6 +29,7 @@
     ├── apps.nix
     ├── media.nix
     ├── mime.nix
+    ├── cursor.nix
     ├── noctalia/
     │   └── config.toml
     └── niri/
