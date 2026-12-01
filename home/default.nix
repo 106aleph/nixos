@@ -7,6 +7,7 @@
     ./media.nix
     ./mime.nix
     ./cursor.nix
+    ./serial.nix
   ];
 
   home.username = "aleph";

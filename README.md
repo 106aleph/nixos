@@ -30,6 +30,7 @@
     ├── media.nix
     ├── mime.nix
     ├── cursor.nix
+    ├── serial.nix
     ├── noctalia/
     │   └── config.toml
     └── niri/

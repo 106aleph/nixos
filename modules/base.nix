@@ -32,6 +32,7 @@
       "networkmanager"
       "wheel"
       "video"
+      "dialout"
     ];
   };
 
